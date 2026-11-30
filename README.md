@@ -1,16 +1,14 @@
 ![Udgam English 125M · Udgam Labs](./assets/banner.png)
 
-**UDGAM LABS** · Experimental language model · 125M parameters
-
 # Udgam English 125M
 
-**v0.1.0 · An open English model experiment from Udgam Labs**
+An open 125M-parameter English model experiment, v0.1.0.
+
+[Model page](https://udgamlabs.com/models/english-125m) · [Hugging Face](https://huggingface.co/udgamlabs/udgam-english-125m/tree/v0.1.0) · [Complete distribution ZIP](https://github.com/udgamlabs/udgam-english-125m/releases/tag/v0.1.0) · [Write-up](https://udgamlabs.com/blog/english-125m)
 
 We trained a 125,829,314-parameter model from random weights and built our own 16,384-token tokenizer. The release includes a base model, a conversation-tuned variant, offline inference, a local fine-tuning tool, the training recipe and the negative results. Udgam Labs is based in India and builds for a global audience.
 
 **The performance target failed.** This recipe did not beat Sarvam-1 or the smaller SmolLM2 baselines. It is a research artifact, not a reliable general assistant.
-
-[Download models on Hugging Face](https://huggingface.co/udgamlabs/udgam-english-125m/tree/v0.1.0) · [Complete distribution ZIP](https://github.com/udgamlabs/udgam-english-125m/releases/tag/v0.1.0) · [Udgam Labs](https://www.udgamlabs.com/)
 
 ## Results we are releasing
 
@@ -78,4 +76,10 @@ We welcome reproducible bug reports and independent improvements. Remove persona
 
 ---
 
-**About Udgam Labs.** Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Udgam (उद्गम) is Sanskrit for origin. [udgamlabs.com](https://udgamlabs.com)
+## About Udgam Labs
+
+Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Today we build free, open and useful AI models, and we publish them with honest numbers and a plain account of where each one falls short. Udgam (उद्गम) is Sanskrit for origin.
+
+[udgamlabs.com](https://udgamlabs.com)
+
+Udgam Labs · AI research from first principles
