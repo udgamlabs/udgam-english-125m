@@ -30,6 +30,10 @@ All numbers are from the table above. Both variants are behind every baseline on
 conversation 46.40%, against 51.76% for SmolLM2-135M, 57.40% for SmolLM2-360M and 68.08% for Sarvam-1. Both failed all
 five task floors and the 52% macro floor, and passed 0/24 strict automatic instruction checks.
 
+- The repaired packer (`release/scripts/pack_main_repaired.py`) does not re-check committed shard hashes when it
+  resumes, unlike the other two packers. The scripts in `release/` stay exactly as they ran for the September
+  release, so this is a known gap.
+
 ## Run a model
 
 **This Git checkout contains source and documentation, not the two `model.pt` files.** Obtain the complete repository snapshot at tag `v0.1.0` from Hugging Face, or the original sealed ZIP from the GitHub release. The GitHub-generated source-code ZIP is also source-only.
